@@ -1,1 +1,1 @@
-[Diagrama de clases](Diagrama de clases)
+[Diagrama de clases](Diagrama-de-clases)
