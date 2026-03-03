@@ -1,0 +1,5 @@
+El proyecto consiste en el desarrollo de una aplicación para la gestión de eventos y venta de boletas en línea, orientada a brindar una experiencia sencilla y organizada tanto para los organizadores como para los usuarios. La plataforma permitirá administrar la creación de eventos, la disponibilidad de entradas por zonas o localidades y el proceso de compra de boletas de forma segura.
+
+La aplicación incluirá funcionalidades para que los usuarios puedan consultar los eventos disponibles, seleccionar las boletas según su preferencia y realizar reservas que posteriormente podrán ser confirmadas mediante el registro del pago. Asimismo, el sistema llevará el control del estado de cada compra, permitiendo a los usuarios visualizar su historial de transacciones y el estado de sus boletas.
+
+En general, el sistema busca ofrecer una solución integral para la organización de eventos y la comercialización de entradas, garantizando control sobre la disponibilidad, seguimiento de pagos y una adecuada gestión de las reservas dentro de la plataforma.
