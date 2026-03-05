@@ -1,0 +1,20 @@
+| Código | Nombre                            | PU | Prioridad | Responsable |
+| ------ | --------------------------------- | -- | --------- | ----------- |
+| HU001  | Crear evento                      | M  | Alta      | @BrandonFG  |
+| HU002  | Validar datos del evento          | S  | Alta      | @Pipe1506    |
+| HU003  | Registrar patrocinador del evento | S  | Media     | @BrandonFG      |
+| HU004  | Ver lista de eventos disponibles  | M  | Alta      | @Pipe1506   |
+| HU005  | Ver detalle de evento             | S  | Alta      | @BrandonFG      |
+| HU006  | Reservar boletas                  | M  | Alta      | @pipe1506    |
+| HU007  | Seleccionar zona de boletas       | S  | Alta      | @BrandonFG      |
+| HU008  | Limitar compra de boletas         | S  | Alta      | @Pipe1506    |
+| HU009  | Registrar datos del comprador     | S  | Alta      | @BrandonFG      |
+| HU010  | Seleccionar método de pago        | S  | Alta      | @Pipe1506    |
+| HU011  | Confirmar reserva de boletas      | M  | Alta      | @BrandonFG      |
+| HU012  | Reportar pago de boletas          | M  | Alta      | @Pipe1506    |
+| HU013  | Validar pago realizado            | S  | Alta      | @BrandonFG      |
+| HU014  | Liberar boletas por no pago       | M  | Alta      | @Pipe1506    |
+| HU015  | Ver historial de compras          | M  | Media     | @BrandonFG      |
+| HU016  | Ver estado de las compras         | S  | Media     | @Pipe1506   |
+
+---
