@@ -1,12 +1,7 @@
 | Codigo            | Descripción                              | Rol           | Usuario Funcional          |
 | ---------------------- | ----------------------------------- | ------------- | -------------------------- |
-| RQ-01  | Como usuario quiero crear un evento con hora, nombre del evento, lugar, número de las boletas,
-fecha y patrocinador.   | @ |           |
-| RQ-02 | Como usuario quiero comprar boletas para un evento, los datos requeridos son: nombre del evento,
-la zona y el número de boletas, nombre del comprador y cédula del comprador. debe permitirme seleccionar
-el método de pago con el cual yo haría el pago, puede ser tarjeta débito, crédito y pse como usuario
-puedo comprar boletas de diferentes zonas pero máximo puedo comprar 10, dentro del registro de la compra
-debe digitar nombre y cédula. | @ |           |
+| RQ-01  | Como usuario quiero crear un evento con hora, nombre del evento, lugar, número de las boletas, fecha y patrocinador.   | @ |           |
+| RQ-02 | Como usuario quiero comprar boletas para un evento, los datos requeridos son: nombre del evento, la zona y el número de boletas, nombre del comprador y cédula del comprador. debe permitirme seleccionar el método de pago con el cual yo haría el pago, puede ser tarjeta débito, crédito y pse como usuario puedo comprar boletas de diferentes zonas pero máximo puedo comprar 10, dentro del registro de la compra debe digitar nombre y cédula. | @ |           |
 | RQ-03 | Como usuario quiero reportar el pago de las boletas reservadas para lo cual debe solicitarme mi número de
 identificación y si existe en el sistema permitirme registrar el número de comprobante con el valor pagado,
 si el valor concuerda las boletas se deben asignar al comprador. Las boletas deben mantenerse reservadas por
