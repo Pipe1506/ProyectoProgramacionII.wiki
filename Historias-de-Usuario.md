@@ -1,6 +1,6 @@
 | Código | Nombre                            | PU | Prioridad | Responsable |
 | ------ | --------------------------------- | -- | --------- | ----------- |
-| HU001  | Crear evento                      | M  | Alta      | @BrandonFG  |
+| [HU001](HU001)  | Crear evento                      | M  | Alta      | @BrandonFG  |
 | HU002  | Validar datos del evento          | S  | Alta      | @Pipe1506    |
 | HU003  | Registrar patrocinador del evento | S  | Media     | @BrandonFG      |
 | HU004  | Ver lista de eventos disponibles  | M  | Alta      | @Pipe1506   |
