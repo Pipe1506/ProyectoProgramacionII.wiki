@@ -8,13 +8,12 @@
 | [HU006](HU006)  | Reservar boletas                  | M  | Alta      | @pipe1506    |
 | [HU007](HU007)  | Seleccionar zona de boletas       | S  | Alta      | @BrandonFG      |
 | [HU008](HU008)  | Limitar compra de boletas         | S  | Alta      | @Pipe1506    |
-| HU009  | Registrar datos del comprador     | S  | Alta      | @BrandonFG      |
-| HU010  | Seleccionar método de pago        | S  | Alta      | @Pipe1506    |
-| HU011  | Confirmar reserva de boletas      | M  | Alta      | @BrandonFG      |
-| HU012  | Reportar pago de boletas          | M  | Alta      | @Pipe1506    |
-| HU013  | Validar pago realizado            | S  | Alta      | @BrandonFG      |
-| HU014  | Liberar boletas por no pago       | M  | Alta      | @Pipe1506    |
-| HU015  | Ver historial de compras          | M  | Media     | @BrandonFG      |
-| HU016  | Ver estado de las compras         | S  | Media     | @Pipe1506   |
-
+| [HU009](HU009)  | Registrar datos del comprador     | S  | Alta      | @BrandonFG      |
+| [HU010](HU010)  | Seleccionar método de pago        | S  | Alta      | @Pipe1506    |
+| [HU011](HU011)  | Confirmar reserva de boletas      | M  | Alta      | @BrandonFG      |
+| [HU012](HU012)  | Reportar pago de boletas          | M  | Alta      | @Pipe1506    |
+| [HU013](HU013)  | Validar pago realizado            | S  | Alta      | @BrandonFG      |
+| [HU014](HU014)  | Liberar boletas por no pago       | M  | Alta      | @Pipe1506    |
+| [HU015](HU015)  | Ver historial de compras          | M  | Media     | @BrandonFG      |
+| [HU016](HU016)  | Ver estado de las compras         | S  | Media     | @Pipe1506   |
 ---
