@@ -1,10 +1,27 @@
+Modelo conceptual
+
 [Enunciado del proyecto](Enunciado-del-proyecto)
 
-[Diagrama de clases](Diagrama-de-clases)
-
-[Diagrama de casos de uso](Diagrama-de-casos-de-uso)
+--
+Análisis
 
 [Requerimientos](Requerimientos)
 
+[Diagrama de casos de uso](Diagrama-de-casos-de-uso)
+
 [Historias de Usuario](Historias-de-Usuario)
+
+--
+
+Diseño UML de la solución
+
+[Diagrama de clases](Diagrama-de-clases)
+
+--
+
+
+
+
+
+
 
