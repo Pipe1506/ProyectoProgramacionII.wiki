@@ -11,6 +11,8 @@ Análisis
 
 > [Historias de Usuario](Historias-de-Usuario)
 
+>[Prototipo Pagina](Prototipo-Pagina)
+
 ---
 
 Diseño UML de la solución
